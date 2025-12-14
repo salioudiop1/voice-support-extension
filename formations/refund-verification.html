@@ -1,0 +1,108 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Refund Verification — définition</h2>
+    <p>
+      <strong>Refund Verification</strong> est le processus par lequel les remboursements <u>à haut risque</u> sont transmis
+      à l’équipe <strong>Back-office On duty</strong> pour vérification avant tout retour de fonds.
+    </p>
+  </section>
+
+  <!-- 2) Typologies -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Typologies</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Avec création de ticket</strong> — <em>suite à une demande d’annulation d’un transfert par scan</em>.
+        <div class="mt-2" data-template="refund-verif-scan-ack"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Traitement DANS LES 48H -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-hourglass-half me-2"></i> Traitement <u>dans les 48h</u></h2>
+
+    <h3 class="mt-2"><i class="fa fa-user me-2"></i> Le SENDER réclame l’annulation initiée</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          inviter à patienter (délai 48h).
+        </div>
+        <div class="mt-2" data-template="refund-verif-wait-48h-sender"></div>
+      </div>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-rotate-left me-2"></i> Le SENDER veut <u>renoncer</u> à l’annulation</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          Inviter le client à patienter et poster la demande dans le channel #digital-support en mentionnant @sn-digitalbackoffice.
+        </div>
+        <div class="mt-2" data-template="refund-verif-sender-renounce-48h"></div>
+      </div>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-user-check me-2"></i> Le RECIPIENT confirme l’annulation</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          Renvoyer les fonds à l’expéditeur en utilisant l’option « Turn Frozen Funds into Sender » sur Front.
+        </div>
+        <div class="mt-2" data-template="refund-verif-recipient-confirm-48h"></div>
+      </div>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-scale-balanced me-2"></i> Le RECIPIENT <u>conteste</u> l’annulation</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          Créer un ticket de « Refunding Dispute » et inviter le client à patienter. Le traitement sera effectué sous 72h.
+        </div>
+        <div class="mt-2" data-template="refund-verif-recipient-contest-48h"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) Traitement AU-DELÀ DES 48H (suite Dispute) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-clock-rotate-left me-2"></i> Traitement <u>au-delà</u> des 48h</h2>
+
+    <h3 class="mt-2"><i class="fa fa-hand-holding-dollar me-2"></i> Le SENDER souhaite être rembourser</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          Inviter le client à patienter et poster la demande sur le channel #digital-support en taguant @sn-digitalbackoffice.
+        </div>
+        <div class="mt-2" data-template="refund-verif-after48h-sender-wants-refund"></div>
+      </div>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-circle-check me-2"></i> Le RECIPIENT dit avoir été remboursé</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          Inviter le client à patienter et poster la demande sur le channel #digital-support en taguant @sn-digitalbackoffice.
+        </div>
+        <div class="mt-2" data-template="refund-verif-after48h-recipient-claims-refund"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-triangle-exclamation me-2"></i> Rappels</h2>
+    <ul>
+      <li>Ne jamais promettre un remboursement avant l’issue de la vérification.</li>
+      <li>Utiliser les canaux internes indiqués (<code>#digital-support</code>, <code>@sn-digitalbackoffice</code>).</li>
+    </ul>
+  </section>
+
+</div>

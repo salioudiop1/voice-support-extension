@@ -1,0 +1,65 @@
+<div class="course-content">
+
+  <!-- 1) Description -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> À quoi sert le Clear PIN Block ?</h2>
+    <p>
+      L’option <strong>Clear PIN Block</strong> permet d’annuler le temps d’attente imposé
+      quand un client a saisi <u>plusieurs mauvais codes PIN (3 tentatives)</u>.
+    </p>
+    <div class="note-card">
+      Le compte est réellement bloqué uniquement si le client ignore le message d’avertissement :<br/>
+      <em>« Il vous reste trois tentatives. Veuillez contacter le service Support pour réinitialiser votre code secret ».</em>
+    </div>
+  </section>
+
+  <!-- 2) Quand l’utiliser / Quand ne pas l’utiliser -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-traffic-light me-2"></i> Conditions d’usage</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Utiliser Clear PIN Block</strong> <u>uniquement</u> si le client
+        <strong>se souvient de son code secret</strong> (il s’est juste trompé).
+      </div>
+      <div class="note-card warning">
+        <strong>Ne pas utiliser</strong> si le client <u>a oublié</u> son code secret.
+        Dans ce cas, suivre le process <em>Recover / Reset PIN</em>.
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Étapes opérateur -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Étapes</h2>
+
+    <h3 class="mt-2"><i class="fa fa-id-badge me-2"></i> 1 — Identifier le client</h3>
+    <p>Procéder à l’identification : <strong>Nom &amp; Prénom</strong>.</p>
+    <div data-template="clear-pin-ident"></div>
+
+    <h3 class="mt-3"><i class="fa fa-question-circle me-2"></i> 2 — Confirmer qu’il connaît encore son PIN</h3>
+    <div data-template="clear-pin-remember-check"></div>
+    <div class="rep-note compact" style="margin-top: 10px;">
+      <div class="rep-label">Consigne rep</div>
+      Si le client <u>ne se souvient pas</u> de son PIN, <strong>ne pas lever</strong> le blocage et basculer vers le process <em>Reset PIN</em>.
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-wrench me-2"></i> 3 — Lever le blocage (si le client connaît son PIN)</h3>
+    <div class="rep-note info">
+      <div class="rep-label">Front</div>
+      Cliquer sur le bouton <strong>Clear PIN Block</strong>.
+    </div>
+    <div class="rep-note neutral mt-2">
+      <div class="rep-label">Slack (interne)</div>
+      Exécuter : <code>/toolsn remove_login_rate_limit +22177XXXXXXX "too many attempts"</code>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-paper-plane me-2"></i> 4 — Informer le client</h3>
+    <div data-template="clear-pin-done"></div>
+
+    <h3 class="mt-4"><i class="fa fa-route me-2"></i> Cas où le client <u>ne</u> connaît <u>pas</u> son PIN</h3>
+    <div class="rep-note warning">
+      <div class="rep-label">Consigne rep</div>
+      Ne pas lever le blocage. Suivre le process du <em>Recover / Reset PIN</em>.
+    </div>
+  </section>
+</div>

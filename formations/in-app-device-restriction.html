@@ -1,0 +1,74 @@
+<div class="course-content">
+
+  <!-- 1) Contexte -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Contexte</h2>
+    <p>
+      <strong>In-App Device Restriction</strong> est une mesure de sécurité qui limite l’accès du compte Wave
+      à un seul appareil autorisé.  
+      Sur Front, une bannière affiche les actions possibles : <code>Change Device</code> et/ou <code>Disable Feature</code>.
+    </p>
+    <div class="rep-note warning">
+      <span class="rep-label">Consigne rep</span>
+      Toujours <u>expliquer clairement la raison du blocage</u>.  
+      La vérification d’identité (KYC) n’est requise <strong>que si le client nous contacte avec un numéro différent</strong> de celui lié au compte.  
+      Le déblocage se fait ensuite directement depuis la bannière Front.
+    </div>
+  </section>
+
+  <!-- 2) Vérifications préalables -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Vérifications préalables</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identification</strong> — nom &amp; prénom complets + <u>numéro objet</u>.
+        <div class="mt-2" data-template="device-restriction-ident"></div>
+      </div>
+      <div class="info-card">
+        <strong>Si le client contacte avec un <u>autre numéro</u></strong> — poser les questions de sécurité (KYC1 / KYC2).
+        <div class="mt-2" data-template="device-restriction-kyc-different-number"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Process -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Process</h2>
+
+    <h3 class="mt-2"><i class="fa fa-bullhorn me-2"></i> 1 — Expliquer le blocage</h3>
+    <p>Indiquer au client que son compte est limité à un appareil unique.</p>
+    <div class="mt-2" data-template="device-restriction-explain"></div>
+
+    <div class="mt-2" data-template="device-restriction-choice"></div>
+
+    <h3 class="mt-3"><i class="fa fa-mobile-screen me-2"></i> 2 — Choix de l’action</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Option A — Change Device</strong>
+        <p>Autoriser le <u>nouvel appareil</u> tout en conservant la restriction active.</p>
+        <div class="rep-note success">
+          <span class="rep-label">Front</span> Cliquer <code>Change Device</code> puis confirmer.
+        </div>
+        <div class="mt-2" data-template="device-restriction-done-change"></div>
+      </div>
+      <div class="info-card">
+        <strong>Option B — Disable Feature</strong>
+        <p>Désactiver complètement la restriction pour permettre la connexion depuis <u>n’importe quel appareil</u>.</p>
+        <div class="rep-note success">
+          <span class="rep-label">Front</span> Cliquer <code>Disable Feature</code> puis confirmer.
+        </div>
+        <div class="mt-2" data-template="device-restriction-done-disable"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-shield-halved me-2"></i> Rappels</h2>
+    <ul>
+      <li>Effectuer les vérifications KYC <strong>uniquement</strong> si le numéro de contact est <u>différent</u> de celui du compte.</li>
+      <li><strong>Pas besoin de demander</strong> la marque ni le modèle des téléphones (ancien / nouveau).</li>
+    </ul>
+  </section>
+
+</div>

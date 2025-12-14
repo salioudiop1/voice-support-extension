@@ -1,0 +1,49 @@
+<div class="course-content">
+
+  <!-- Documents acceptés -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-id-card me-2"></i> Documents acceptés</h2>
+    <ul>
+      <li><strong>SN ID CARD (CNI)</strong></li>
+      <li><strong>PASSEPORT</strong></li>
+      <li><strong>CARTE CONSULAIRE</strong></li>
+      <li><strong>CARTE D'IDENTITÉ ÉTRANGÈRE</strong></li>
+    </ul>
+  </section>
+
+  <!-- Points de contrôle -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-clipboard-check me-2"></i> Points de contrôle</h2>
+    <ul>
+      <li>Le type de document soumis par le client est accepté. <em>Le cas échéant, rejeter.</em></li>
+      <li>Le nom affiché sur Front correspond à celui du document. <em>Le cas échéant, corriger.</em></li>
+      <li>Les informations inscrites sur le document sont lisibles. <em>Le cas échéant, rejeter.</em></li>
+      <li>Le document est valable (non expiré). <em>Le cas échéant, rejeter.</em></li>
+    </ul>
+  </section>
+
+  <!-- Cas 1 : Sénégal -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-location-dot me-2"></i> Cas 1 — Client au Sénégal</h2>
+    <ul>
+      <li>Identifier le client (nom et prénom au complet).</li>
+      <li>S’assurer qu’il dispose d’une pièce d’identité valide.</li>
+      <li>Le rediriger vers un agent Wave pour le déplafonnement.</li>
+    </ul>
+
+    <!-- Template : Déplafonnement (au Sénégal) -->
+    <div class="mt-2" data-template="deplafonnement-sn"></div>
+  </section>
+
+  <!-- Cas 2 : Hors du pays -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-plane-departure me-2"></i> Cas 2 — Client hors du pays</h2>
+    <p>
+      Le déplafonnement <strong>à distance n’est pas disponible</strong> pour des raisons de conformité.
+    </p>
+
+    <!-- Template : Déplafonnement (hors Sénégal) -->
+    <div class="mt-2" data-template="deplafonnement-hors-sn"></div>
+  </section>
+
+</div>

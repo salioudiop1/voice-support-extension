@@ -1,0 +1,12 @@
+console.log('[inject] juste après injection', {
+    valueProp: target.value,
+    valueAttr: target.getAttribute?.('value'),
+  });
+  setTimeout(() => {
+    console.log('[inject] après 100ms', {
+      valueProp: target.value,
+      valueAttr: target.getAttribute?.('value'),
+    });
+  }, 100);
+
+  

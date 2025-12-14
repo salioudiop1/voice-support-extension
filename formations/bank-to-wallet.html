@@ -1,0 +1,72 @@
+<div class="course-content">
+
+  <!-- Contexte -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Contexte</h2>
+    <p>
+      Lorsqu’un client change le téléphone initialement lié au service <strong>Bank to Wallet</strong>,
+      le <u>nouvel appareil</u> doit être autorisé. Sans cette autorisation, il ne pourra pas effectuer des transactions.
+    </p>
+    <div class="rep-note warning">
+      <span class="rep-label">Consigne rep</span>
+      Pour ce type de cas, <u>signaler au Back-office</u> via <code>#digital-support</code> en taguant
+      <code>@sn-digitalbackoffice</code> avec toutes les infos requises (voir ci-dessous).
+    </div>
+  </section>
+
+  <!-- Activation Bank ↔ Wave (clé d’activation) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-link me-2"></i> Activer Bank ↔ Wave (clé d’activation)</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="section-intro mb-1">
+          Demander au client de lancer l’activation depuis l’app Wave, puis d’apporter la <strong>clé d’activation</strong> à sa banque.
+        </div>
+        <!-- Template côté client : étapes d’activation -->
+        <div class="mt-2" data-template="b2w-activ"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lier un nouvel appareil (device link) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-mobile-screen-button me-2"></i> Lier un <u>nouvel appareil</u></h2>
+
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Prérequis — Collecte d’informations (obligatoire)</strong>
+        <ul class="mb-0 mt-1">
+          <li>Nom &amp; prénom (complets)</li>
+          <li>Numéro Wave (objet de la demande)</li>
+          <li>Banque</li>
+          <li><u>Numéro de CNI</u> (obligatoire)</li>
+          <li>Marque &amp; modèle de l’<strong>ancien</strong> téléphone</li>
+          <li>Marque &amp; modèle du <strong>nouveau</strong> téléphone</li>
+          <li>Localisation (ville)</li>
+        </ul>
+        <!-- Template de demande d'infos -->
+        <div class="mt-2" data-template="b2w-linkdevice"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Identification manquante (pas de CNI) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-id-card me-2"></i> Cas — Identification manquante (CNI)</h2>
+    <div class="note-card">
+      Si le client n’est pas encore identifié, l’<u>identification</u> doit être faite avant toute liaison banque ↔ Wave.
+    </div>
+    <!-- Message prêt à envoyer -->
+    <div class="mt-2" data-template="b2w-identification"></div>
+  </section>
+
+  <!-- Rappels & sécurité -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-shield-halved me-2"></i> Rappels &amp; sécurité</h2>
+    <ul>
+      <li>Exiger le <strong>numéro de CNI</strong> pour tout linking d’appareil.</li>
+      <li>Vérifier la cohérence des modèles <em>(ancien ↔ nouveau)</em> avant l’escalade.</li>
+    </ul>
+  </section>
+
+</div>

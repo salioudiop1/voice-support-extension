@@ -1,0 +1,82 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Refund — définition</h2>
+    <p>
+      Le <strong>Refund</strong> est l’action d’annuler un transfert <u>en totalité</u> vers le compte de l’émetteur (sender),
+      ou <u>partiellement</u> lorsqu’une partie des fonds a déjà été utilisée.
+    </p>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Vérifications BOT</strong>
+        <div class="small text-muted mb-1">S’assurer que le client a répondu aux questions du BOT.</div>
+        <div class="section-intro mb-1">Si des informations <em>manquent</em>, demander les précisions avec le template :</div>
+        <div class="mt-2" data-template="refund-info"></div>
+      </div>
+
+      <div class="info-card">
+        <strong>Identification</strong>
+        <ul class="mb-0 mt-1">
+          <li>Nom &amp; Prénom du client</li>
+          <li>Numéro de téléphone (objet de la demande)</li>
+          <li>Références de la transaction si disponibles (montant, date, destinataire)</li>
+        </ul>
+        <div class="mt-2" data-template="refund-screenshot"></div>
+        <div class="section-intro mt-2">Une fois conforme, procéder au refund puis confirmer au client :</div>
+        <div class="mt-2" data-template="refund-done"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Disponibilité des fonds -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-piggy-bank me-2"></i> Disponibilité des fonds</h2>
+    <div class="note-card">
+      Si les fonds ont déjà été utilisés par le bénéficiaire, l’annulation est impossible.
+      Utiliser l’un des messages ci-dessous selon le contexte.
+    </div>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="mt-2" data-template="refund-ko"></div>
+      </div>
+      <div class="info-card">
+        <strong>Si le client insiste</strong>
+        <div class="mt-2" data-template="refund-ko-insiste"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Dispute & suivi fraude -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-shield-halved me-2"></i> Dispute & suivi fraude</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Cas “refund dispute”</strong>
+        <ul class="mb-0 mt-1">
+          <li>Vérifier si une <em>remontée</em> a été faite vers l’équipe <strong>Fraude</strong> (<code>sn-fraud-tickets</code>).</li>
+          <li>Si le client ajoute de nouveaux éléments, en informer la Fraude en répondant au ticket existant.</li>
+        </ul>
+      </div>
+      <div class="note-card">
+        <strong>PS :</strong> si la transaction a plus de <u>30 jours</u>, faire la remontée dans le channel
+        <strong>BO</strong> pour prise en charge.
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-triangle-exclamation me-2"></i> Rappels</h2>
+    <ul>
+      <li>Ne <strong>promets jamais</strong> un refund avant d’avoir validé les prérequis et la disponibilité des fonds.</li>
+      <li>En cas d’<strong>annulation partielle</strong>, préciser clairement le <strong>montant remboursé</strong>.</li>
+    </ul>
+  </section>
+
+</div>

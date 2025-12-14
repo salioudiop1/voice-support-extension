@@ -1,0 +1,83 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Forget QR — définition</h2>
+    <p>
+      <strong>Forget QR</strong> consiste à <u>détacher une carte QR</u> d’un compte Wave.
+    </p>
+
+    <!-- Consigne rep -->
+    <div class="rep-note neutral mt-2">
+      <div class="rep-label">CONSIGNE REP</div>
+      Ne <strong>demandez jamais</strong> le code PIN au client. Vérifiez seulement s’il
+      <u>se souvient</u> de son PIN afin d’orienter le traitement (Forget QR seul vs Forget QR + Reset PIN).
+    </div>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identification :</strong> Nom &amp; Prénom du client.
+        <div class="mt-2" data-template="forget-qr-id"></div>
+      </div>
+      <div class="info-card">
+        <strong>Numéro concerné :</strong> recueillir et confirmer le <u>numéro du compte</u> lié à la carte QR.
+      </div>
+      <div class="info-card">
+        <strong>Vérification interne :</strong> contrôler côté front si la carte est <u>liée à un code secret (PIN)</u>.
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Arbre de décision (résumé du flow) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Décision</h2>
+
+    <!-- Consigne rep -->
+    <div class="rep-note info mb-2">
+      <div class="rep-label">CONSIGNE REP</div>
+      Si le client <u>n’a jamais défini</u> de PIN (card user sans app), faites uniquement <strong>Forget QR</strong>.
+      S’il souhaite passer à l’app, accompagnez-le ensuite avec le <em>process Reset PIN</em>.
+    </div>
+
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Cas A — PIN défini</strong><br/>
+        • Le client <u>se souvient</u> de son PIN → effectuer uniquement <em>Forget QR</em> (fin).<br/>
+        • Le client a <u>oublié</u> son PIN → appliquer <em>Recover / Reset PIN</em>, puis détacher la carte si demandé.
+      </div>
+      <div class="info-card">
+        <strong>Cas B — PIN non défini</strong> (souvent <em>jamais eu l’app</em>)<br/>
+        • Limiter l’action à <em>Forget QR</em>.<br/>
+        • S’il veut utiliser <u>l’application</u> → première connexion via <em>Reset PIN</em>.
+      </div>
+      <div class="note-card">
+        <strong>Card user sans app :</strong> demander s’il veut continuer avec la carte QR ou passer à l’app.
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Exécution & message au client -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-wrench me-2"></i> Exécution</h2>
+
+    <!-- Consigne rep -->
+    <div class="rep-note neutral mb-2">
+      <div class="rep-label">CONSIGNE REP</div>
+      Effectuez le <strong>Forget QR</strong> via Front. Si un Reset PIN s’impose,
+      suivez le process dédié.
+    </div>
+
+    <ol>
+      <li>Valider l’identité et le numéro.</li>
+      <li>Suivre l’arbre de décision (Reset PIN si nécessaire).</li>
+      <li>Procéder au <strong>Forget QR</strong>.</li>
+    </ol>
+
+    <p class="mb-2">Informer ensuite le client :</p>
+    <div class="mt-2" data-template="forget-qr-suite"></div>
+  </section>
+</div>

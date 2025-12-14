@@ -1,0 +1,81 @@
+<div class="course-content">
+
+  <!-- Contexte -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Contexte</h2>
+    <p>
+      La <strong>Minor Compliance</strong> s’applique lorsque l’<u>autorisation parentale</u> est requise pour qu’un
+      <strong>client KYC2 âgé de moins de 18 ans</strong> puisse effectuer certaines opérations.
+    </p>
+    <div class="card-list">
+      <div class="info-card">
+        Sur ordre de la BCEAO, tout utilisateur &lt; 18 ans a besoin d’un <strong>aval du parent/tuteur</strong> avant :
+        <ul class="mb-0 mt-1">
+          <li>un <strong>transfert</strong> de son compte vers un autre compte ;</li>
+          <li>un <strong>achat de crédit</strong> ou <strong>paiement de factures</strong>.</li>
+        </ul>
+      </div>
+      <div class="note-card">
+        <strong>Exception :</strong> <u>les retraits</u> ne nécessitent pas d’autorisation.
+      </div>
+    </div>
+  </section>
+
+  <!-- Prérequis (rappel agent) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identifier l’appelant</strong> (Nom/Prénom) et confirmer le <strong>numéro objet</strong>.
+      </div>
+      <div class="info-card">
+        <strong>Vérifier le statut KYC2</strong> du mineur et du garant.
+      </div>
+    </div>
+  </section>
+
+  <!-- Conditions d’approbation -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa-solid fa-check me-2"></i> Conditions d’approbation du garant</h2>
+    <ul>
+      <li>Le garant (parent/tuteur) doit être <strong>KYC2</strong> ;</li>
+      <li>Le garant doit être <strong>majeur</strong> ;</li>
+      <li>Le garant doit être <strong>connecté à l’application</strong>.</li>
+    </ul>
+  </section>
+
+  <!-- Comment assister -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-hands-helping me-2"></i> Comment assister le mineur / le parent</h2>
+
+    <div class="card-list">
+
+      <div class="info-card">
+        <div class="section-title mb-1"><i class="fa fa-user me-2"></i> Appel du <strong>mineur</strong></div>
+        <p class="mb-2">
+          Envoyer le lien de demande d’approbation via Front ou :
+          <code>/toolsn send_minor_request_link +221770000000</code>
+        </p>
+        <!-- Template côté mineur -->
+        <div data-template="minor-compliance1"></div>
+      </div>
+
+      <div class="info-card">
+        <div class="section-title mb-1"><i class="fa fa-user-shield me-2"></i> Appel du <strong>tuteur/parent</strong></div>
+        <p class="mb-2">
+          Envoyer le lien d’approbation via Front ou :
+          <code>/toolsn send_guardian_approval_link +221760000000</code>
+        </p>
+        <!-- Template côté tuteur -->
+        <div data-template="minor-compliance2"></div>
+      </div>
+
+      <!-- Après approbation validée : message au mineur -->
+      <div class="note-card">
+        <strong>Après validation de l’approbation :</strong> informer le mineur qu’il peut réaliser transferts et paiements.
+        <div class="mt-2" data-template="minor-compliance-approved"></div>
+      </div>
+
+    </div>
+  </section>
+</div>

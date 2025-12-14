@@ -1,0 +1,66 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-unlock me-2"></i> Unblock account / Stolen phone — définition</h2>
+    <p>
+      Le déblocage de compte s’applique lorsqu’un client a fait bloquer son compte (téléphone/SIM perdus, volés, etc.) et
+      nous recontacte après avoir <strong>récupéré sa SIM</strong>. Après vérifications KYC, l’agent <u>débloque le compte</u>.
+    </p>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identifier le client</strong> : Nom &amp; Prénom, puis confirmer le <u>numéro objet</u> de la demande.
+        <div class="mt-2" data-template="unblock-ident-ask"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Traitement -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Traitement</h2>
+
+    <h3 class="mt-2"><i class="fa fa-user-check me-2"></i> 1 — Vérifier identité & KYC</h3>
+    <p>Valider les points KYC ci-dessous.</p>
+
+    <div class="info-card">
+        <strong>Questions de sécurité (KYC)</strong> — valider à minima :
+        <ul class="mb-0 mt-1">
+            <li>Nature &amp; <u>montant</u> de la dernière transaction</li>
+            <li><u>Adresse</u> du point du dernier dépôt / retrait</li>
+            <li>Selon profil : <u>N° CNI</u> (KYC2) <em>ou</em> <u>contact habituel</u> (KYC1)</li>
+        </ul>
+        <div class="mt-2" data-template="unblock-kyc-ask"></div>
+    </div>
+
+    <p>En cas d’incohérence :</p>
+
+    <div class="mt-2" data-template="unblock-kyc-failed"></div>
+
+    <h3 class="mt-3"><i class="fa fa-unlock-keyhole me-2"></i> 2 — Débloquer le compte</h3>
+    <p>Si tout est conforme, procéder au <strong>déblocage</strong> dans l’outil interne, puis confirmer au client :</p>
+    <div class="mt-2" data-template="unblock-done"></div>
+
+    <h3 class="mt-3"><i class="fa fa-plane-departure me-2"></i> 3 — Cas SIM non récupérable</h3>
+
+    <div class="note-card">
+        <strong>SIM non récupérable</strong> : proposer d’<u>ouvrir un nouveau compte</u> à son nom (identifié) puis
+        demander un <em>Move balance</em> vers ce nouveau compte.
+        <div class="mt-2" data-template="unblock-sim-lost"></div>
+        <!-- Variante générique déjà existante -->
+        <div class="mt-2" data-template="get-smscode-solut1"></div>
+    </div>
+  </section>
+
+  <!-- 4) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-triangle-exclamation me-2"></i> Rappels</h2>
+    <ul>
+      <li>En cas de doute KYC, <u>ne pas procéder</u>.</li>
+    </ul>
+  </section>
+</div>

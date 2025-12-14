@@ -1,0 +1,180 @@
+<div class="course-content">
+  <!-- OUVERTURE DE POINT -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-store me-2"></i> Ouverture de point Wave</h2>
+
+    <div class="info-card">
+      <div class="rep-note compact">
+        <span class="rep-label">Consigne rep</span>
+        question préliminaire — « Avez-vous déjà soumis une demande d'ouverture de point (formulaire en ligne) ? »
+      </div>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-1 me-2"></i> Cas 1 — Demande initiale (jamais rempli le formulaire)</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          envoyer le lien du formulaire et demander au client de patienter (aucun délai communiqué).
+        </div>
+        <!-- Message client -->
+        <div data-template="agent-open-point-initial"></div>
+      </div>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-2 me-2"></i> Cas 2 — Formulaire déjà rempli</h3>
+    <div class="card-list">
+
+      <div class="info-card">
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          demander « Avez-vous reçu un retour ? »
+        </div>
+
+        <div class="info-card">
+          <strong>2.a — Le client a reçu un message</strong>
+          <div class="rep-note compact">
+            <span class="rep-label">Consigne rep</span>
+            demander le contenu / une capture pour adapter l’explication.
+          </div>
+          <!-- Message client -->
+          <div class="mt-2" data-template="agent-open-point-got-reply"></div>
+        </div>
+
+        <div class="info-card mt-2">
+          <strong>2.b — Le client n’a pas reçu de retour</strong>
+          <div class="rep-note compact">
+            <span class="rep-label">Consigne rep</span>
+            confirmer que la demande est en cours, sans indiquer de délai.
+          </div>
+          <!-- Message client -->
+          <div class="mt-2" data-template="agent-open-point-no-reply"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIN AGENT -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-key me-2"></i> Code PIN — Application Agent</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>J’ai oublié le code PIN (Agent app)</strong>
+        <div class="rep-note">
+          <span class="rep-label">Consigne rep</span>
+          suivre le <em>process Reset PIN</em> et demander <u>obligatoirement la CNI</u>.
+        </div>
+      </div>
+
+      <div class="info-card">
+        <strong>Je souhaite modifier le code PIN (Agent app)</strong>
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          guider l’agent vers Paramètres &gt; Changer le code PIN.
+        </div>
+        <!-- Message client -->
+        <div class="mt-2" data-template="agent-app-change-pin"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHANGEMENTS & ADMINISTRATION -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-sliders me-2"></i> Changements & Administration</h2>
+    <div class="grid-4">
+
+      <div class="info-card">
+        <strong>Ajouter / désactiver l’assistant</strong>
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          inviter l’agent à passer par son responsable d’équipe.
+        </div>
+        <!-- Message client -->
+        <div class="mt-2" data-template="agent-assistant-contact-tl"></div>
+      </div>
+
+      <div class="info-card">
+        <strong>Changer mon numéro principal</strong>
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          renvoyer vers le responsable d’équipe.
+        </div>
+        <!-- Message client -->
+        <div class="mt-2" data-template="agent-main-number-contact-tl"></div>
+      </div>
+
+      <div class="info-card">
+        <strong>Changer le nom de la boutique</strong>
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          renvoyer vers le responsable d’équipe.
+        </div>
+        <!-- Message client -->
+        <div class="mt-2" data-template="agent-shopname-contact-tl"></div>
+      </div>
+
+      <div class="info-card">
+        <strong>Supprimer mes <em>Rebalance limits</em></strong>
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          Si non flagué → faire la demande via Front (bouton « Request to suspend rebalance limits ») ; 
+          si flagué → demander à l’agent de contacter son responsable de zone.
+        </div>
+        <!-- Messages client -->
+        <div class="mt-2">
+          <div class="mb-2" data-template="agent-rebalance-limits-unflagged"></div>
+          <div data-template="agent-rebalance-limits-flagged"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- COMMISSION / UV / PERFORMANCE -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-percent me-2"></i> Commission & UV</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Réduction de commission — demande d’explication</strong>
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          Effectuer la demande depuis Front en utilisant le bouton « Request to explain commission cuts ».
+        </div>
+        <!-- Message client -->
+        <div class="mt-2" data-template="agent-commission-cut-escalate-risk"></div>
+      </div>
+
+      <div class="info-card">
+        <strong>En savoir plus sur l’Overdraft / Formation / Performance</strong>
+        <div class="rep-note compact">
+          <span class="rep-label">Consigne rep</span>
+          orienter vers son responsable de zone.
+        </div>
+        <!-- Message client -->
+        <div class="mt-2" data-template="agent-training-performance"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OVERDRAFT -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-shield-halved me-2"></i> Overdraft (UV de secours)</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <div class="rep-note">
+          <span class="rep-label">Consigne rep</span>
+          rappeler les règles-clés :
+          <ul class="mb-0 mt-1">
+            <li>Éligibles : SMS en début de mois ; activation dans l’app Agent.</li>
+            <li>Remboursement au plus tard <u>le lendemain avant 00h</u> (sinon pénalité <strong>1%/jour</strong>).</li>
+            <li><strong>40%</strong> des commissions générées via UV de secours reviennent à Wave.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="info-card">
+        <!-- Message client (récapitulatif pédagogique) -->
+        <div data-template="agent-overdraft-summary"></div>
+      </div>
+    </div>
+  </section>
+</div>

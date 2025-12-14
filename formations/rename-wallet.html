@@ -1,0 +1,60 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Rename wallet — définition</h2>
+    <p>
+      <strong>Rename wallet</strong> permet de modifier le <u>nom d’un bénéficiaire</u> qui n’a pas de compte Wave
+      et qui reçoit un transfert par <em>code de retrait (WD code)</em>.
+    </p>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Seul le sender</strong> (émetteur) peut demander la modification.
+      </div>
+      <div class="info-card">
+        <strong>Identification :</strong> Nom &amp; Prénom de l’appelant (sender).
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Process opérateur -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Process</h2>
+
+    <!-- Étape A : Qui nous contacte ? -->
+    <h3 class="mt-2"><i class="fa fa-user-check me-2"></i> Vérifier qui nous contacte</h3>
+    <p>Confirmer si c’est le <strong>sender</strong> (émetteur du transfert) ou le <strong>destinataire</strong>.</p>
+    <div class="rep-note neutral">
+      <div class="rep-label">Choix</div>
+      <ul class="mb-0">
+        <li><strong>C’est le sender</strong> → passer à la collecte des informations.</li>
+        <li><strong>C’est le destinataire</strong> → envoyer le message ci-dessous, puis clôturer.</li>
+      </ul>
+    </div>
+    <!-- Message si ce n'est PAS le sender -->
+    <div class="mt-2" data-template="rename-wallet-only-sender"></div>
+
+    <!-- Étape B : Collecte des infos (si sender) -->
+    <h3 class="mt-3"><i class="fa fa-address-book me-2"></i> Recueillir les informations</h3>
+    <p>Demander :</p>
+    <ul>
+      <li>le <strong>numéro bénéficiaire</strong> ;</li>
+      <li>le <strong>nouveau nom complet</strong> à appliquer (orthographe exacte).</li>
+    </ul>
+    <div class="mt-2" data-template="rename-wallet-beneficiary-and-newname"></div>
+
+    <!-- Étape C : Exécuter -->
+    <h3 class="mt-3"><i class="fa fa-pen-to-square me-2"></i> Exécuter le rename</h3>
+    <p>Procéder au <em>Rename wallet</em> dans l’outil interne dès que les éléments sont validés.</p>
+
+    <!-- Étape D : Informer -->
+    <h3 class="mt-3"><i class="fa fa-paper-plane me-2"></i> Informer le client</h3>
+    <div class="mt-2" data-template="rename-wallet-done"></div>
+  </section>
+
+</div>

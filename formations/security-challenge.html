@@ -1,0 +1,88 @@
+<div class="course-content">
+
+  <!-- 1) Contexte -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Contexte</h2>
+    <p>
+      Le <strong>Security Challenge</strong> apparaît lorsqu’une <u>activité inhabituelle</u> est détectée
+      (transaction jugée risquée, <em>login</em> depuis un <u>nouvel appareil</u>, etc.).
+      Un contrôle supplémentaire est alors appliqué pour protéger le compte.
+    </p>
+    <div class="rep-note warning">
+      <span class="rep-label">Consigne rep</span>
+      Toujours <u>expliquer la raison du blocage</u> au client avant traitement, puis poser les
+      questions KYC. Débloquer ensuite via le bouton <code>CLEAR</code> sur Front si tout est conforme.
+    </div>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identifier le client</strong> — Nom &amp; Prénom + numéro objet de la demande.
+        <div class="mt-2" data-template="sc-ident"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Process -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Process</h2>
+
+    <h3 class="mt-2"><i class="fa fa-bullhorn me-2"></i> 1 — Expliquer la raison du blocage</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Message générique</strong>
+        <div class="mt-2" data-template="sc-reason"></div>
+      </div>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-user-check me-2"></i> 2 — Vérifier l’identité (KYC)</h3>
+    <ul>
+      <li>Poser les questions selon le niveau KYC.</li>
+      <li>Si <u>incohérences</u> → <em>ne pas</em> débloquer et demander des éléments complémentaires.</li>
+    </ul>
+
+    <div class="info-card">
+        <strong>KYC2</strong> — questions à valider :
+        <ul class="mb-0 mt-1">
+          <li>Date de naissance,</li>
+          <li>Adresse du point Wave du dernier dépôt/retrait,</li>
+          <li>Nature et montant de la dernière transaction.</li>
+        </ul>
+        <div class="mt-2" data-template="sc-kyc2"></div>
+    </div>
+
+      <div class="info-card">
+        <strong>KYC1</strong> — alternatives de vérification :
+        <ul class="mb-0 mt-1">
+          <li>Nom &amp; prénom d’un contact de transaction fréquent, <em>ou</em></li>
+          <li>Nature &amp; montant d’une transaction récente.</li>
+        </ul>
+        <div class="mt-2" data-template="sc-kyc1"></div>
+      </div>
+
+    <h3 class="mt-3"><i class="fa fa-unlock-keyhole me-2"></i> 3 — Lever le blocage (CLEAR)</h3>
+    <div class="rep-note success">
+      <span class="rep-label">Action Front</span>
+      Après validations KYC, cliquer sur <code>CLEAR</code> pour lever le <em>Security Challenge</em> sur l’appareil.
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-paper-plane me-2"></i> 4 — Informer le client</h3>
+    <div class="mt-2" data-template="sc-cleared"></div>
+
+    <h3 class="mt-3"><i class="fa fa-triangle-exclamation me-2"></i> 5 — Si les infos ne matchent pas</h3>
+    <div class="mt-2" data-template="sc-mismatch"></div>
+  </section>
+
+  <!-- 4) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-shield-halved me-2"></i> Rappels sécurité</h2>
+    <div class="card-list">
+      <div class="note-card">
+        <div data-template="sc-edu"></div>
+      </div>
+    </div>
+  </section>
+</div>

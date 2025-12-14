@@ -1,0 +1,47 @@
+{
+  "manifest_version": 3,
+  "name": "Wave Front Assist",
+  "version": "1.0.10",
+  "description": "Ajoute un bouton d'assistance sur la page Front pour ouvrir l'assistant.",
+  "icons": { "128": "assets/logo.png" },
+
+  "permissions": [],                      
+  "host_permissions": [],                  
+
+  "content_scripts": [
+    {
+      "matches": [
+        "https://frontplugin.wave-internal.com/*",
+        "https://flex.wave.com/*",
+        "https://flex.sn.wave-internal.com/*",
+        "https://*.twil.io/*",
+        "https://support.sn.wave-internal.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "widget.js",
+        "dist/assistant-adapter.js",
+        "dist/templates-adapter.js",
+        "dist/formations-adapter.js",
+        "assets/*",
+        "flows/*",
+        "templates/*",
+        "processes/*",
+        "formations/*",
+        "dist/assets/*"
+      ],
+      "matches": [
+        "https://frontplugin.wave-internal.com/*",
+        "https://flex.wave.com/*",
+        "https://support.sn.wave-internal.com/*"
+      ]
+    }
+  ]
+}

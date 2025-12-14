@@ -1,0 +1,131 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+  <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Cas de décès — définition</h2>
+  <p>
+    Lorsqu’un proche signale le <strong>décès</strong> d’un titulaire de compte, l’accès à ce compte devient
+    <u>impossible</u>. Dès la réception d’un <strong>certificat de décès officiel</strong> correspondant au compte,
+    nous procédons à la <em>déconnexion de tous les appareils associés</em> par mesure de sécurité, puis le dossier
+    est transmis à l’équipe dédiée pour traitement. Les fonds peuvent ensuite être <em>mis à disposition</em>
+    des bénéficiaires conformément aux documents fournis.
+  </p>
+</section>
+
+  <!-- 2) Prérequis & collecte initiale -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis & collecte initiale</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identification du demandeur</strong> — nom & prénom, numéro de contact, <u>lien de parenté</u> avec le défunt.
+      </div>
+      <div class="info-card">
+        <strong>Certificat de décès</strong> — exiger une <u>photo lisible</u> (autorité émettrice, date et identité visibles).
+        <div class="mt-2" data-template="deces-ask-relation-cert"></div>
+      </div>
+      <div class="note-card">
+        <strong>Important</strong> — Sans <u>certificat de décès officiel</u>, <b>ne pas</b> procéder.
+        <div class="mt-2" data-template="deces-no-block-without-cert"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Vérification & blocage -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-user-lock me-2"></i> Vérification & blocage</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Vérifier la correspondance</strong>
+        <ul class="mb-0 mt-1">
+          <li>Nom/prénom sur le certificat ↔ titulaire du compte</li>
+          <li>Autres éléments d’identification disponibles (si applicable)</li>
+        </ul>
+        <div class="note-card mt-2">
+          <strong>Si le certificat ne correspond pas</strong>
+          <div class="mt-2" data-template="deces-cert-mismatch"></div>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <strong>Déconnexion des appareils</strong>
+        <p class="mb-2">
+          Si le certificat <u>correspond</u>, <strong>déconnecter immédiatement</strong> le compte de tous les
+          appareils connectés (logout), puis :
+        </p>
+        <div class="rep-note success">
+          <span class="rep-label">Slack</span>
+          Faire la remontée dans <code>#sn-deceases-cases</code>.
+        </div>
+        <div class="mt-2" data-template="deces-internal-slack-note"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Mise à disposition des fonds (dossiers & documents) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-file-lines me-2"></i> Mise à disposition des fonds — dossiers & documents</h2>
+
+    <div class="note-card">
+      <strong>Où envoyer le dossier ?</strong>
+      <p class="mb-0">
+        Dépôt au <u>Siège Social (Namer VDN)</u> ou par <code>WhatsApp</code>
+        (selon les instructions du template). Suivre la liste de pièces selon le cas ci-dessous.
+      </p>
+    </div>
+
+    <h3 class="mt-3"><i class="fa fa-person me-2"></i> Titulaire <u>majeur</u></h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Solde ≤ 10 000 F</strong>
+        <div class="mt-2" data-template="cas-de-deces1-mini"></div>
+      </div>
+      <div class="info-card">
+        <strong>Solde ≤ 500 000 F</strong>
+        <div class="mt-2" data-template="cas-de-deces1"></div>
+      </div>
+      <div class="info-card">
+        <strong>Solde &gt; 500 000 F</strong>
+        <div class="mt-2" data-template="cas-de-deces2"></div>
+      </div>
+    </div>
+
+    <h3 class="mt-4"><i class="fa fa-child me-2"></i> Titulaire <u>mineur</u></h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Solde ≤ 10 000 F</strong>
+        <div class="mt-2" data-template="cas-de-deces1-mini"></div>
+      </div>
+      <div class="info-card">
+        <strong>Solde ≤ 500 000 F</strong>
+        <div class="mt-2" data-template="cas-de-deces-mineur-leq-500k"></div>
+      </div>
+      <div class="info-card">
+        <strong>Solde &gt; 500 000 F</strong>
+        <div class="mt-2" data-template="cas-de-deces-mineur-gt-500k"></div>
+      </div>
+    </div>
+
+    <div class="note-card mt-3">
+      <strong>Compte sans fonds</strong>
+      <div class="mt-2" data-template="cas-de-deces-pasdefond"></div>
+    </div>
+  </section>
+
+  <!-- 5) Récupération du numéro / SIM -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-sim-card me-2"></i> Récupération du numéro / SIM</h2>
+    <div class="info-card">
+      <p class="mb-0">Si la famille souhaite réutiliser le <u>numéro</u>, demander la <u>ré-identification à leur nom</u> auprès de l’opérateur,
+        puis revenir vers nous pour l’usage du compte.</p>
+      <div class="mt-2" data-template="cas-de-deces-recuperation-sim"></div>
+    </div>
+  </section>
+
+  <!-- 6) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-lightbulb me-2"></i> Rappels</h2>
+    <ul>
+      <li><strong>Certificat de décès obligatoire</strong>. Sans certificat officiel, ne pas procéder.</li>
+    </ul>
+  </section>
+</div>

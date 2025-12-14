@@ -1,0 +1,114 @@
+<div class="course-content">
+
+  <!-- Contexte -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Contexte</h2>
+    <p>
+      Le <strong>Dormancy Block</strong> correspond au blocage d’un compte pour <u>inactivité prolongée</u>.
+      Il s’applique selon le profil KYC et l’activité du compte, avec des règles de suspension et de fermeture automatique.
+    </p>
+  </section>
+
+  <!-- Qui est concerné ? -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-users me-2"></i> Qui est concerné ?</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>KYC1 & solde ≤ 500 F</strong>
+        <ul class="mb-0 mt-1">
+          <li>Notification après <strong>5 mois</strong> d’inactivité ;</li>
+          <li>Compte <u>suspendu</u> avec mention <em>“Dormancy Block”</em> après <strong>6 mois</strong> ;</li>
+          <li>Si KYC1 <em>sans aucune transaction</em> : <u>compte terminé</u> après 6 mois.</li>
+        </ul>
+      </div>
+
+      <!-- Consigne rep -->
+      <div class="rep-note info mt-2">
+        <div class="rep-label">CONSIGNE REP</div>
+        Comptes <u>terminés avec solde</u> : les fonds sont transférés vers <em>« Fonds non réclamés »</em>.
+        Si un client réclame ses fonds, <strong>créer un ticket</strong> <em>escalate to group lead</em>.
+      </div>
+    </div>
+  </section>
+
+  <!-- Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        Demander :
+        <ul class="mb-0 mt-1">
+          <li><strong>Numéro de téléphone</strong> (objet de la demande) ;</li>
+          <li><strong>Prénom &amp; Nom</strong>.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <strong>Si l’identification est conforme</strong> → <u>lever le Dormancy Block</u> puis :
+        <ul class="mb-0 mt-1">
+          <li>Demander si le client <strong>se souvient de son PIN</strong> ;</li>
+          <li>Si OUI → confirmer le déblocage (template ci-dessous) ;</li>
+          <li>Si NON → faire les <u>vérifications de sécurité</u> pour l’aider à définir un nouveau PIN (Recover/Reset PIN).</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <strong>Si l’identification n’est pas conforme</strong> :
+        <ul class="mb-0 mt-1">
+          <li>Demander la <strong>date d’achat de la SIM</strong> ;</li>
+          <li>Demander s’il y a déjà eu un compte Wave sur ce numéro ;</li>
+          <li>Suivre le <u>process SIM réattribuée / Terminate User</u>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Demande d'infos initiales -->
+    <div class="mt-2" data-template="dormancy-ident-ask"></div>
+  </section>
+
+  <!-- Cas 1 : Identification conforme -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-user-check me-2"></i> Cas 1 — Identification conforme</h2>
+
+    <h3 class="mt-2"><i class="fa fa-unlock me-2"></i> Déblocage &amp; confirmation</h3>
+    <div class="note-card">
+      Une fois le compte débloqué, confirmer au client qu’il peut se reconnecter.
+    </div>
+    <div class="mt-2" data-template="dormancy"></div>
+
+    <h3 class="mt-3"><i class="fa-solid fa-unlock-keyhole me-2"></i> Client <u>ne se souvient pas</u> de son PIN</h3>
+    <p>Effectuer les vérifications de sécurité, puis procéder au Recover/Reset PIN.</p>
+    <ul>
+      <li>Adresse du <strong>point Wave</strong> habituel (dépôt/retrait) ;</li>
+      <li><strong>N° de CNI</strong> (KYC2) ;</li>
+      <li><strong>Nom d’un contact habituel</strong> de transaction (KYC1).</li>
+    </ul>
+    <div class="mt-2" data-template="dormancy-kyc-ask"></div>
+    <!-- Étapes Reset PIN (réutilise les templates existants) -->
+    <div class="mt-2" data-template="reset-pin-match-1"></div>
+    <div class="mt-2" data-template="reset-pin-match-2"></div>
+    <div class="mt-2" data-template="reset-pin-done"></div>
+  </section>
+
+  <!-- Cas 2 : Identification non conforme -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-user-xmark me-2"></i> Cas 2 — Identification non conforme</h2>
+    <p>Basculer sur le process <strong>Carte SIM réattribuée / Terminate User</strong>.</p>
+    <div class="mt-2" data-template="sim-reat-ident-ask"></div>
+  </section>
+
+  <!-- Cas 3 : Dormancy à l'étranger -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-plane-departure me-2"></i> Cas 3 — Client à l’étranger</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Le client connaît son PIN</strong> : procéder au déblocage et l’<u>assister en cas de problème de réception du SMS</u>.
+        <div class="mt-2" data-template="dormancy-abroad-known-pin"></div>
+      </div>
+      <div class="note-card warning">
+        <strong>Le client ne connaît pas son PIN</strong> : après déblocage, <u>prévenir</u> que la réinitialisation du PIN
+        n’est <strong>pas disponible depuis l’étranger</strong>.
+        <div class="mt-2" data-template="dormancy-abroad-reset-unavailable"></div>
+      </div>
+    </div>
+  </section>
+
+</div>

@@ -1,0 +1,107 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> SMS Code — définition</h2>
+    <p>
+      Le <strong>SMS Code</strong> est un code de <u>4 chiffres</u> envoyé :
+      <br>• à chaque transaction initiée par un agent pour un détenteur de carte ;
+      <br>• à chaque <em>nouvelle connexion</em> d’un App User.
+    </p>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identification :</strong> nom et prénom au complet.
+        <!-- Demande d’infos de base -->
+        <div class="mt-2" data-template="sms-code-info"></div>
+      </div>
+      <div class="info-card">
+        <strong>Numéro objet :</strong> confirmer le <u>numéro concerné</u>.
+      </div>
+      <div class="info-card">
+        <strong>Localisation actuelle</strong> et <strong>possession de la SIM</strong>.
+      </div>
+    </div>
+    <div class="note-card" style="margin-top: 10px;">
+      Le code ne peut être communiqué <u>qu’après vérification KYC complet</u> et si les conditions ci-dessous sont respectées.
+    </div>
+  </section>
+
+  <!-- 3) Cas & traitement -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Cas &amp; traitement</h2>
+
+    <!-- 3.1 Sénégal + SIM -->
+    <h3 class="mt-2"><i class="fa fa-location-dot me-2"></i> 1 — Client au Sénégal <em>avec</em> SIM</h3>
+    <div class="info-card">
+      Valider les points de contrôle :
+      <ul class="mb-0 mt-1">
+        <li>Nature et <strong>montant</strong> de la dernière transaction</li>
+        <li><strong>Adresse</strong> du point du dernier dépôt / retrait</li>
+        <li>Alternatives : <em>Nom d’un contact habituel (KYC1)</em> ou <em>N° de CNI (KYC2)</em></li>
+      </ul>
+    </div>
+    <!-- ➜ Demande prête à envoyer pour récupérer ces infos KYC -->
+    <div class="mt-2" data-template="sms-code-kyc-request"></div>
+
+    <p class="mt-2">Si tout est <strong>OK</strong> → communiquer le code :</p>
+    <div class="mt-2" data-template="sms-code-send"></div>
+
+    <!-- 3.2 Sénégal + pas de SIM -->
+    <h3 class="mt-4"><i class="fa fa-sim-card me-2"></i> 2 — Client au Sénégal <em>sans</em> SIM</h3>
+    <div class="note-card warning">
+      Ne pas communiquer le code. Orienter le client vers son opérateur pour récupérer la SIM
+      ou, si besoin, ouvrir un nouveau compte puis demander un <em>move balance</em>.
+    </div>
+    <div class="card-list mt-2">
+      <div class="info-card">
+        <strong>Message sécurité (pas de SIM)</strong>
+        <div class="mt-2" data-template="sms-code-2"></div>
+      </div>
+      <div class="info-card">
+        <strong>Solution move balance (ouvrir un nouveau compte)</strong>
+        <div class="mt-2" data-template="get-smscode-solut1"></div>
+      </div>
+    </div>
+
+    <!-- 3.3 Client à l’étranger -->
+    <h3 class="mt-4"><i class="fa fa-plane-departure me-2"></i> 3 — Client à l’étranger</h3>
+    <div class="info-card">
+      Valider les <strong>mêmes points KYC</strong> (nature/montant &amp; adresse du dernier dépôt/retrait,
+      alternatives KYC1/KYC2).
+    </div>
+    <!-- ➜ Demande prête à envoyer pour récupérer ces infos KYC -->
+    <div class="mt-2" data-template="sms-code-kyc-request"></div>
+
+    <p class="mt-2">Différence : envoyer d’abord l’<strong>alerte</strong> ci-dessous, puis le code.</p>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Alerte – risque de réattribution SIM</strong>
+        <div class="mt-2" data-template="sms-code-abroad-alert"></div>
+      </div>
+      <div class="info-card">
+        <strong>Communication du code</strong>
+        <div class="mt-2" data-template="sms-code-send"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Numéro ne match pas -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-user-xmark me-2"></i> SMS Code — numéro ne match pas</h2>
+    <div class="note-card">
+      Dans ce cas, les <strong>3 contrôles sont obligatoires</strong> :
+      <ol class="mb-0 mt-1">
+        <li>Nature et montant de la dernière transaction</li>
+        <li>Adresse du point WAVE du dernier dépôt/retrait</li>
+        <li>Numéro de CNI</li>
+      </ol>
+    </div>
+    <div class="mt-2" data-template="sms-code-no-match-kyc"></div>
+  </section>
+
+</div>

@@ -1,0 +1,113 @@
+<div class="course-content">
+
+  <!-- 1) Description -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Rename user — définition</h2>
+    <p>
+      <strong>Rename user</strong> permet de modifier le <u>nom du titulaire</u> d’un compte Wave.
+    </p>
+  </section>
+
+  <!-- 2) Prérequis (rappel) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Numéro concerné :</strong> demander/valider le <u>numéro du compte à renommer</u>.
+      </div>
+      <div class="info-card">
+        <strong>Nom actuel enregistré :</strong> demander/valider le <u>nom actuellement enregistré</u> sur le compte.
+      </div>
+      <div class="info-card">
+        <strong>Vérifications KYC (2 éléments) :</strong>
+        <ul class="mb-0 mt-1">
+          <li>Nature et <u>montant</u> de la dernière transaction</li>
+          <li><u>Adresse</u> du point du dernier dépôt / retrait</li>
+        </ul>
+        <div class="small text-muted mt-1">
+          Si un seul élément est conforme, demander une alternative :
+          <em>contact habituel (KYC1)</em> ou <em>N° CNI/passeport (KYC2)</em>.
+        </div>
+      </div>
+      <div class="note-card">
+        <strong>Important :</strong> ne pas procéder si les informations sont <u>fausses</u> ou <u>incohérentes</u>.
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Process -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Process</h2>
+
+    <!-- Étape A : Numéro & nom actuel -->
+    <h3 class="mt-2"><i class="fa fa-user-check me-2"></i> Vérifier le numéro & le nom actuel</h3>
+    <p>Demander au client :</p>
+    <ul>
+      <li>le <strong>numéro du compte</strong> objet de la demande ;</li>
+      <li>le <strong>nom actuel enregistré</strong> sur le compte.</li>
+    </ul>
+    <div class="mt-2" data-template="rename-user-number-and-current-name"></div>
+    <div class="rep-note neutral mt-2">
+      <div class="rep-label">Choix</div>
+      <ul class="mb-0">
+        <li><strong>Tout est OK</strong> → passer aux vérifications KYC.</li>
+        <li><strong>Prénom &amp; Nom non conformes</strong> → <u>ne pas procéder</u> (clôture).</li>
+      </ul>
+    </div>
+
+    <!-- Étape B : KYC à 2 éléments -->
+    <h3 class="mt-3"><i class="fa fa-shield-halved me-2"></i> Vérifications KYC (2 éléments)</h3>
+    <p>Pour vérifications, demander :</p>
+    <ul>
+      <li>la <strong>nature</strong> et le <strong>montant</strong> de la <u>dernière transaction</u> ;</li>
+      <li>l’<strong>adresse</strong> du <u>point</u> du dernier dépôt/retrait.</li>
+    </ul>
+    <div class="mt-2" data-template="rename-user-kyc-two-items"></div>
+    <div class="rep-note neutral mt-2">
+      <div class="rep-label">Choix</div>
+      <ul class="mb-0">
+        <li><strong>Tout est conforme</strong> → passer à la validation du nouveau nom.</li>
+        <li><strong>1 élément conforme</strong> → choisir le type d’alternative <strong>KYC1</strong> ou <strong>KYC2</strong> ci-dessous.</li>
+        <li><strong>Infos non conformes</strong> → <u>ne pas procéder</u> (clôture).</li>
+      </ul>
+    </div>
+
+    <!-- Étape C : Si 1 seul élément conforme → choisir KYC1/KYC2 -->
+    <h3 class="mt-3"><i class="fa fa-id-badge me-2"></i> Alternative KYC (si 1 seul élément conforme)</h3>
+    <div class="rep-note neutral">
+      <div class="rep-label">Choix</div>
+      <ul class="mb-0">
+        <li><strong>Client KYC1</strong> (contact habituel) → envoyer la demande ci-dessous.</li>
+        <li><strong>Client KYC2</strong> (CNI/passeport) → envoyer la demande ci-dessous.</li>
+      </ul>
+    </div>
+    <div class="card-list mt-2">
+      <div class="info-card">
+        <strong>Demande KYC1</strong>
+        <div class="mt-2" data-template="rename-user-kyc1-request"></div>
+      </div>
+      <div class="info-card">
+        <strong>Demande KYC2</strong>
+        <div class="mt-2" data-template="rename-user-kyc2-request"></div>
+      </div>
+    </div>
+    <div class="rep-note compact mt-2">
+      <div class="rep-label">Validation</div>
+      Si l’élément complémentaire est <strong>conforme</strong> → poursuivre. Sinon → <u>ne pas procéder</u>.
+    </div>
+
+    <!-- Étape D : Nouveau nom -->
+    <h3 class="mt-3"><i class="fa fa-pen-to-square me-2"></i> Valider le <u>nouveau nom complet</u></h3>
+    <p>Confirmer avec le client l’orthographe exacte (accents, espaces, majuscules).</p>
+    <div class="mt-2" data-template="rename-user-new-name-request"></div>
+
+    <!-- Étape E : Procéder -->
+    <h3 class="mt-3"><i class="fa fa-check-circle me-2"></i> Procéder au rename</h3>
+    <p>Effectuer la modification dans l’outil interne une fois les contrôles validés.</p>
+
+    <!-- Étape F : Informer -->
+    <h3 class="mt-3"><i class="fa fa-paper-plane me-2"></i> Informer le client</h3>
+    <div class="mt-2" data-template="rename-user-done"></div>
+  </section>
+
+</div>

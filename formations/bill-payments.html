@@ -1,0 +1,120 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Bill Payments — définition</h2>
+    <p>
+      Les <strong>Bill Payments</strong> couvrent les paiements de factures effectués chez nos partenaires
+      (<em>Senelec, Woyofal, Sen’Eau, Canal+, Rapido, Baobab+</em>, etc.).
+    </p>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identifier le client</strong> : Nom &amp; Prénom, numéro Wave, type de facture.
+      </div>
+      <div class="info-card">
+        <strong>Collecter les détails du paiement</strong> : référence/abonnement, montant, date/heure, 
+        <em>Partner Tx ID</em> (si disponible), reçu/capture éventuelle.
+        <div class="mt-2" data-template="bill-pay-ask-basics"></div>
+      </div>
+      <div class="note-card">
+        Si le problème est lié au partenaire et qu’il n’est <u>pas explicable</u> côté support,
+        <strong>escalader via Front</strong> avec le bouton <em>“Report Bill Pay Problem”</em>.
+        <div class="mt-2" data-template="bill-pay-escalation-integration"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Cas particuliers -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-sitemap me-2"></i> Cas particuliers & annulation</h2>
+
+    <!-- SENELEC / SEN'EAU -->
+    <h3 class="mt-2"><i class="fa fa-bolt me-2"></i> Senelec / <i class="fa fa-droplet me-1"></i> Sen’Eau</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Bon de coupure reçu après paiement ?</strong><br>
+        Communiquer au client le <em>Partner Tx ID</em> pour présentation aux guichets Senelec / Sen’Eau.
+        <div class="mt-2" data-template="bill-pay-senelec-seneau-partner-txid"></div>
+      </div>
+      <div class="note-card warning">
+        <strong>Non annulable :</strong> ces paiements ne peuvent pas être annulés.
+        <div class="mt-2" data-template="bill-pay-non-cancellable"></div>
+      </div>
+    </div>
+
+    <!-- WOYOFAL -->
+    <h3 class="mt-4"><i class="fa fa-plug me-2"></i> Woyofal</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Code de recharge non reçu</strong> : renvoyer via le bouton <em>Bill Pay code</em> dans Front ou le communiquer oralement.
+        <div class="mt-2" data-template="bill-pay-woyofal-resend"></div>
+      </div>
+      <div class="info-card">
+        <strong>Assistance technique</strong> (compteur, code failed, kWh, etc.) : rediriger vers le service client Woyofal
+        <strong>301006666 / 338676666</strong>.
+        <div class="mt-2" data-template="bill-pay-woyofal-support"></div>
+      </div>
+      <div class="note-card warning">
+        <strong>Non annulable :</strong> les paiements Woyofal ne peuvent pas être annulés.
+        <div class="mt-2" data-template="bill-pay-non-cancellable"></div>
+      </div>
+    </div>
+
+    <!-- BAOBAB+ -->
+    <h3 class="mt-4"><i class="fa fa-solar-panel me-2"></i> Baobab+</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Annulation possible si et seulement si</strong> le crédit <u>n’a pas été utilisé</u>.
+        <div class="mt-2" data-template="bill-pay-baobab-cancel-possible"></div>
+      </div>
+      <div class="note-card">
+        Si le crédit a déjà été consommé (même partiellement), <u>annulation impossible</u>.
+        <div class="mt-2" data-template="bill-pay-baobab-cancel-unavailable"></div>
+      </div>
+    </div>
+
+    <!-- RAPIDO -->
+    <h3 class="mt-4"><i class="fa fa-gas-pump me-2"></i> Rapido</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Annulation possible</strong> uniquement si le <u>montant total rechargé est encore disponible</u>.
+        <div class="mt-2" data-template="bill-pay-rapido-cancel-possible"></div>
+      </div>
+    </div>
+
+    <!-- CANAL+ -->
+    <h3 class="mt-4"><i class="fa fa-tv me-2"></i> Canal+</h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Erreur de numéro d’abonnement</strong> :
+        <ul class="mb-0 mt-1">
+          <li><u>Avant prise d’effet</u> (client contacte ≥ 8 jours avant) : remonter via Front à <em>Integration Ops</em> (joindre le <strong>bon numéro de carte</strong>).</li>
+          <li><u>Après prise d’effet</u> : inviter le client à contacter directement le service client Canal+.</li>
+        </ul>
+      </div>
+      <div class="info-card">
+        <strong>Message — reposition avant prise d’effet</strong>
+        <div class="mt-2" data-template="bill-pay-canal-pre-effect-escalate"></div>
+      </div>
+      <div class="info-card">
+        <strong>Message — après prise d’effet</strong>
+        <div class="mt-2" data-template="bill-pay-canal-post-effect-contact"></div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- 4) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-triangle-exclamation me-2"></i> Rappels</h2>
+    <ul>
+      <li>En cas de doute ou d’inexplicable côté support, <strong>escalader via</strong> <em>Report Bill Pay Problem</em> dans Front.</li>
+    </ul>
+  </section>
+
+</div>

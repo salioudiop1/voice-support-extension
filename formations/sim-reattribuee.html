@@ -1,0 +1,123 @@
+<div class="course-content">
+
+  <!-- Contexte -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Contexte</h2>
+    <p>
+      Ce processus couvre les cas où un client a acheté une <strong>carte SIM réattribuée</strong>
+      (déjà utilisée par une tierce personne possédant un compte Wave), ainsi que les traitements associés
+      (<em>rename user</em>, <em>reset PIN</em>, <em>terminate user</em>).
+    </p>
+  </section>
+
+  <!-- Mémo rapide (interne) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Mémo rapide</h2>
+    <div class="card-list">
+      <div class="note-card">
+        <ul class="mb-0">
+          <li><strong>1ᵉʳ cas</strong> — Compte ouvert <u>sans transactions</u> → vérifier identité + date d’achat SIM → <em>terminate user</em>.</li>
+          <li><strong>2ᵉ cas</strong> — Il y a <u>des transactions</u> → <em>terminate user</em> (<u>prérequis</u> : identification + date d’achat + <strong>preuve d’identification SIM</strong> + confirmer qu’il n’a pas transigé).</li>
+          <li><strong>3ᵉ cas</strong> — <u>Payout 1XBET</u> → collecter captures, <em>terminate</em>, inviter à ouvrir compte KYC2 ; remonter sur le channel <em>@digitalbackoffice</em> (change recipient).</li>
+          <li><strong>4ᵉ cas</strong> — <u>Cession de SIM</u> → parler au propriétaire initial, valider sécurité, puis <em>terminate</em> pour permettre un nouveau compte.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1) Aucun historique de transaction -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-user-check me-2"></i> 1 — Compte sans historique de transaction</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Collecte d’infos (client)</strong>
+        <div class="mt-2" data-template="sim-reat-ident-ask"></div>
+      </div>
+      <div class="note-card">
+        Après validation : faire un <strong>Terminate User</strong>.
+      </div>
+      <div class="info-card">
+        <strong>Confirmation au client</strong>
+        <div class="mt-2" data-template="sim-reattribuee-confirmation"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) Il y a des transactions (Terminate) -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-user-xmark me-2"></i> 2 — Compte avec historique de transactions (Terminate User)</h2>
+    <div class="card-list">
+      <div class="note-card">
+        <strong>Prérequis :</strong> Identification du client + <em>date d’achat de la SIM</em> + <strong>preuve d’identification de la SIM (capture/attestation)</strong>. 
+        <br>Sans la preuve d’identification, <u>on ne peut pas procéder</u>.
+      </div>
+
+      <div class="info-card">
+        <strong>Demande de preuve d’identification SIM (selon opérateur)</strong>
+        <div class="small text-muted mt-1">Utilisez les templates suivants pour guider le client :</div>
+        <div class="mt-2" data-template="yas-sim-ident-ussd"></div>
+        <div class="mt-2" data-template="orange-sim-ident-ussd"></div>
+        <div class="mt-2" data-template="promobile-sim-ident"></div>
+      </div>
+
+      <div class="note-card">
+        <strong>Décision :</strong>
+        <ul class="mb-0">
+          <li><u>Preuve reçue et concordante</u> → procéder au <strong>Terminate User</strong>.</li>
+          <li><u>Pas de preuve / preuve non valide</u> → expliquer au client que <strong>nous ne pouvons pas procéder</strong> tant que la preuve d’identification n’est pas fournie.</li>
+        </ul>
+      </div>
+
+      <div class="info-card">
+        <strong>Confirmation au client (après Terminate)</strong>
+        <div class="mt-2" data-template="sim-reattribuee-confirmation"></div>
+      </div>
+
+      <div class="info-card">
+        <strong>Pas de preuve / preuve non valide</strong>
+        <div class="mt-2" data-template="sim-reat-no-proof"></div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- 3) Payout 1XBET -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-ticket me-2"></i> 3 — Payout 1XBET</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Demande des pièces</strong>
+        <div class="mt-2" data-template="sim-reat-1xbet-ask"></div>
+      </div>
+      <div class="note-card">
+        Si la SIM n’est pas identifiée au nom du client : l’inviter à se rendre chez l’opérateur pour identifier la ligne.
+        S’il ne peut pas : demander au client de contacter <strong>1XBET</strong> pour une annulation.
+        <div class="mt-2" data-template="sim-reat-1xbet-identification-or-cancel"></div>
+      </div>
+      <div class="info-card">
+        <strong>Après Terminate + instruction ouverture compte</strong>
+        <div class="mt-2" data-template="sim-reat-1xbet-terminate"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Cession de carte SIM -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-people-arrows me-2"></i> 4 — Cession de carte SIM</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Validation avec le propriétaire initial</strong>
+        <div class="mt-2" data-template="sim-reat-cession-ask"></div>
+      </div>
+      <div class="note-card">
+        Le compte contient des données personnelles du titulaire initial. Pour protéger sa confidentialité,
+        <strong>terminer l’ancien compte</strong> afin que le nouveau titulaire ouvre un <u>nouveau compte</u>.
+      </div>
+      <div class="info-card">
+        <strong>Confirmation après fermeture</strong>
+        <div class="mt-2" data-template="sim-reat-cession-done"></div>
+      </div>
+    </div>
+  </section>
+
+</div>

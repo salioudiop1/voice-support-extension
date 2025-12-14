@@ -1,0 +1,99 @@
+<div class="course-content">
+
+  <!-- 1) Définition -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Move Balance — définition</h2>
+    <p>
+      Le <strong>Move balance</strong> consiste à <u>déplacer l’intégralité du solde</u> d’un compte Wave vers un autre
+      (pas de montant partiel).
+    </p>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Identifier le client</strong> : Nom &amp; Prénom, puis confirmer le <u>numéro objet</u> de la demande.
+        <!-- Template: identification -->
+        <div class="mt-2" data-template="move-balance-ident"></div>
+      </div>
+      <div class="info-card">
+        <strong>Questions de sécurité (KYC)</strong> — valider a minima :
+        <ul class="mb-0 mt-1">
+          <li>Nature &amp; <u>montant</u> de la dernière transaction</li>
+          <li><u>Adresse</u> du point du dernier dépôt / retrait</li>
+        </ul>
+        <!-- Template: KYC checks -->
+        <div class="mt-2" data-template="move-balance-kyc-ask"></div>
+
+        <div class="note-card mt-2">
+          <strong>Client inactif (longue période sans transaction)</strong> — ajouter l’un des contrôles :
+          <ul class="mb-0 mt-1">
+            <li>Adresse du <strong>point Wave habituel</strong> (dépôts/retraits fréquents),</li>
+            <li><strong>N° de CNI</strong> (KYC2),</li>
+            <li>Nom complet / n° d’un <strong>contact habituel</strong> de transaction (KYC1).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Traitement -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Traitement</h2>
+
+    <!-- Cas Sénégal -->
+    <h3 class="mt-2"><i class="fa fa-location-dot me-2"></i> Client <u>au Sénégal</u></h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Si les contrôles KYC sont validés</strong> :
+        <ul class="mb-0 mt-1">
+          <li>Poster la demande dans <code>#digital-support</code> en taguant <code>@sn-digitalbackoffice</code>.</li>
+        </ul>
+        <div class="mt-2" data-template="move-balance-ds-note-sn"></div>
+      </div>
+      <div class="info-card">
+        <strong>Confirmation au client (après exécution)</strong>
+        <div class="mt-2" data-template="move-balance"></div>
+      </div>
+    </div>
+
+    <!-- Cas Étranger -->
+    <h3 class="mt-4"><i class="fa fa-plane-departure me-2"></i> Client <u>à l’étranger</u></h3>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Demander un <u>proche au Sénégal</u></strong> (compte Wave actif) et collecter les pièces :
+        <ul class="mb-0 mt-1">
+          <li>Numéro Wave du proche,</li>
+          <li>Copie de la <strong>CNI</strong> du client et du proche,</li>
+          <li><strong>Procuration signée</strong> par le client autorisant le virement des fonds.</li>
+        </ul>
+        <!-- Message prêt à envoyer (demande proche + pièces) -->
+        <div class="mt-2" data-template="move-balance-abroad"></div>
+        <!-- Variante déjà existante si perte SIM : réutilise le template global -->
+        <div class="mt-2" data-template="get-smscode-solut1"></div>
+      </div>
+
+      <div class="note-card">
+        <strong>NB</strong> : La <u>procuration signée</u> est obligatoire.
+        <!-- 2 IDs possibles pour compatibilité -->
+        <div class="mt-2" data-template="move-balance-procuration"></div>
+      </div>
+
+      <div class="rep-note">
+        <span class="rep-label">Escalade BO</span>
+        Poster dans <code>#digital-support</code> (tag <code>@sn-digitalbackoffice</code>) avec les pièces jointes (CNI client &amp; proche, procuration).
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-triangle-exclamation me-2"></i> Rappels</h2>
+    <ul>
+      <li>Le move balance déplace <strong>tout le solde</strong> du compte source.</li>
+      <li>Exiger la <strong>CNI</strong> et valider les contrôles KYC avant escalade.</li>
+    </ul>
+  </section>
+</div>

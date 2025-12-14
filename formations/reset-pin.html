@@ -1,0 +1,96 @@
+<div class="course-content">
+
+  <!-- 1) Objectif -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Objectif & principe</h2>
+    <p>
+      Le <strong>Recover / Reset PIN</strong> permet au client de redéfinir lui-même son code secret, après validation des contrôles (KYC).
+    </p>
+  </section>
+
+  <!-- 2) Prérequis -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Prérequis</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Localisation :</strong> vérifier si le client est <u>au Sénégal</u> et qu'il a sa carte sim.<br/>
+          <div class="mt-2" data-template="location-check-senegal"></div>
+         <div class="mt-2" data-template="sim-possession-check"></div>
+         <div style="margin-top: 5px;">
+          • S’il est <em>hors du Sénégal</em>, le reset n’est pas possible car le client ne pourra pas recevoir le code de validation.<br/>
+          • S’il est en <em>roaming</em> et affirme pouvoir recevoir le SMS, poursuivre les contrôles.
+         </div>
+        <!-- Message prêt à envoyer si hors SN -->
+        <div class="mt-2" data-template="reset-pin-etranger"></div>
+      </div>
+
+      <div class="info-card">
+        • S’il n’a plus la SIM (ou ne peut pas recevoir les SMS) → pas de traitement.
+        <!-- Template dédié "sans SIM" -->
+        <div class="mt-2" data-template="reset-pin-no-sim"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) Process & contrôles -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-diagram-project me-2"></i> Process & contrôles</h2>
+
+    <h3 class="mt-2"><i class="fa fa-phone me-2"></i> Étape 1 — Confirmer le numéro</h3>
+    <p>Confirmer avec le client le <strong>numéro objet</strong> de la demande.</p>
+
+    <!-- A) Numéro match -->
+    <h4 class="mt-2"><i class="fa fa-user-check me-2"></i> Cas A — Le numéro <u>match</u></h4>
+    <div class="info-card mb-2">
+      Valider ces points (au moins) :
+      <ul class="mb-0 mt-1">
+        <li>Nature et montant de la dernière transaction</li>
+        <li>Adresse du point du dernier dépôt / retrait</li>
+        <li>Alternative : <em>Nom d’un contact habituel (KYC1)</em> ou <em>N° de CNI (KYC2)</em></li>
+      </ul>
+    </div>
+
+    <!-- Question transaction (2e partie) -->
+    <div class="mt-2" data-template="reset-pin-match"></div>
+
+    <p class="mt-2">Si tout est <strong>OK</strong> → <u>activer</u> le <em>Recovery PIN</em>.</p>
+
+    <!-- Étapes à suivre après activation -->
+    <div class="mt-2" data-template="reset-pin-done"></div>
+
+    <p class="mt-2">Si les éléments fournis sont <strong>faux / incohérents</strong> :</p>
+    <div data-template="reset-pin-false-information"></div>
+
+    <!-- B) Numéro ne match pas -->
+    <h4 class="mt-4"><i class="fa fa-user-xmark me-2"></i> Cas B — Le numéro <u>ne match pas</u></h4>
+    <div class="info-card mb-2">
+      Les 3 points deviennent <strong>obligatoires</strong> :
+      <ul class="mb-0 mt-1">
+        <li>Nature et montant de la dernière transaction</li>
+        <li>Adresse du dernier dépôt / retrait</li>
+        <li>Nom d’un contact habituel (KYC1) <em>ou</em> N° de CNI (KYC2)</li>
+      </ul>
+    </div>
+
+    <!-- Demande d’infos – partie 2 -->
+    <div class="mt-2" data-template="reset-pin-no-match"></div>
+
+    <p class="mt-2">Si tout est <strong>OK</strong> → <u>activer</u> le <em>Recovery PIN</em>.</p>
+
+  </section>
+
+  <!-- 4) Rappels & cas particuliers -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-triangle-exclamation me-2"></i> Rappels & cas particuliers</h2>
+    <div class="card-list">
+      <div class="note-card">
+        Nous ne communiquons <strong>jamais</strong> le <u>code de validation</u> après un recover PIN.
+      </div>
+
+      <div class="note-card warning">
+        <strong>Carte seule / sans application</strong> — si un client demande un reset PIN alors qu’il utilise uniquement la carte sans intention d’utiliser l’app :
+        <u>ne pas procéder</u>. L’inviter à appeler le <strong>200 600</strong>.
+      </div>
+    </div>
+  </section>
+</div>

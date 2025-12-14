@@ -1,0 +1,100 @@
+<div class="course-content">
+
+  <!-- 1) Contexte -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-circle-info me-2"></i> Contexte — Wave Business / Requêtes Marchands</h2>
+    <p>
+      <strong>Wave Business</strong> regroupe des services pour entreprises et organisations :
+    </p>
+    <ul>
+      <li>Paiements de masse ou unitaires (salaires, fournisseurs, per diem, avances, etc.)</li>
+      <li>Paiements marchands (encaisser des clients sur un compte business)</li>
+      <li>Paiements de factures / recharges (Senelec, Sen’Eau, Woyofal, Rapido…)</li>
+      <li>Collectes de fonds</li>
+    </ul>
+  </section>
+
+  <!-- 2) Conditions d’éligibilité -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-list-check me-2"></i> Conditions d’éligibilité</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <ul class="mb-2">
+          <li>Avoir un <strong>compte Wave personnel</strong></li>
+          <li>Compte personnel <strong>déplafonné (KYC2)</strong> ➜ identifié avec <u>pièce d’identité valide</u></li>
+          <li><strong>Aucun</strong> autre compte Wave Business ouvert avec la <u>même pièce d’identité</u></li>
+        </ul>
+
+        <div class="rep-note success">
+          <span class="rep-label">Front</span> More → Request to be a merchant → <strong>Send</strong>
+        </div>
+        <div class="mt-2" data-template="business-send-link"></div>
+
+        <div class="note-card mt-2">
+          <strong>Message prêt (rappel des conditions)</strong>
+          <div class="mt-2" data-template="merchant-eligibility"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2b) Messages selon cas d’inéligibilité -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-triangle-exclamation me-2"></i> Cas d’inéligibilité — messages dédiés</h2>
+    <p class="text-muted mb-2">
+      Dans tous les cas ci-dessous, <u>envoyer le lien de téléchargement</u> de l’app Business pour permettre l’inscription dès que les conditions seront remplies.
+    </p>
+    <div class="card-list">
+
+      <div class="info-card">
+        <strong>Cas A — Pas encore de compte personnel</strong>
+        <p>Le client doit <u>ouvrir un compte perso</u> puis le <u>déplafonner (KYC2)</u>.</p>
+        <div class="rep-note info mt-2">
+          <span class="rep-label">Action</span> Expliquer les étapes ➜ ouverture compte perso → KYC2 → envoyer le lien Business.
+        </div>
+        <div class="mt-2" data-template="business-not-personal-account"></div>
+      </div>
+
+      <div class="info-card">
+        <strong>Cas B — Compte personnel non déplafonné (KYC2)</strong>
+        <p>Le client a un compte perso mais doit le <u>déplafonner (KYC2)</u> avec pièce d’identité valide.</p>
+        <div class="rep-note info mt-2">
+          <span class="rep-label">Action</span> Guider vers le déplafonnement KYC2, puis envoyer le lien Business.
+        </div>
+        <div class="mt-2" data-template="business-personal-not-upgraded"></div>
+      </div>
+
+      <div class="info-card">
+        <strong>Cas C — Déjà un compte Business avec cette pièce</strong>
+        <p>Il est <u>impossible d’ouvrir plusieurs comptes Business</u> avec la même pièce d’identité.</p>
+        <div class="rep-note warning mt-2">
+          <span class="rep-label">Info</span> Rappeler l’unicité par pièce d’identité. Lien Business fourni à titre informatif si les conditions évoluent.
+        </div>
+        <div class="mt-2" data-template="business-already-has-account"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4) Paiement marchand — annulation & escalade -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-receipt me-2"></i> Paiement marchand — annulation & escalade</h2>
+    <div class="card-list">
+      <div class="info-card">
+        <strong>Règle générale</strong>
+        <div class="mt-2" data-template="merchant-cancel-not-possible"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) Rappels -->
+  <section class="lesson-section">
+    <h2 class="section-title"><i class="fa fa-lightbulb me-2"></i> Rappels</h2>
+    <ul>
+      <li>Envoyer le lien Business via <code>Front → More → Request to be a merchant → Send</code></li>
+      <li>Vérifier l’éligibilité : <strong>compte perso</strong> + <strong>KYC2</strong> + <strong>unicité par pièce d’identité</strong></li>
+      <li>Les paiements marchands ne sont <strong>pas annulables</strong> : partager le numéro de support marchand s’il existe dans la <em>note</em>, sinon escalader</li>
+    </ul>
+  </section>
+
+</div>
